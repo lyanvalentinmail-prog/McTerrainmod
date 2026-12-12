@@ -1,0 +1,12 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:aggregate_feature": {
+    "description": {
+      "identifier": "mcterrain:gentle_ridge"
+    },
+    "features": [
+      "mcterrain:ridge_stone_column",
+      "mcterrain:ridge_cap_at_height"
+    ]
+  }
+}

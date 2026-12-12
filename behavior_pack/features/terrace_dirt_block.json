@@ -1,0 +1,16 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:single_block_feature": {
+    "description": {
+      "identifier": "mcterrain:terrace_dirt_block"
+    },
+    "places_block": {
+      "name": "minecraft:dirt"
+    },
+    "enforce_placement_rules": false,
+    "enforce_survivability_rules": false,
+    "may_replace": [
+      "minecraft:air"
+    ]
+  }
+}

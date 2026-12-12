@@ -1,0 +1,16 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:scatter_feature": {
+    "description": {
+      "identifier": "mcterrain:ridge_cap_at_height"
+    },
+    "places_feature": "mcterrain:ridge_cap",
+    "distribution": {
+      "coordinate_eval_order": "xzy",
+      "x": 0,
+      "z": 0,
+      "iterations": 1,
+      "y": "math.floor((math.max(0, (q.noise(v.worldx/245, v.worldz/245) - 0.52)*164 + q.noise(v.worldx/78, v.worldz/78)*1.7)))"
+    }
+  }
+}

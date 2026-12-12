@@ -1,0 +1,29 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:structure_template_feature": {
+    "description": {
+      "identifier": "mcterrain:old_mine_gallery"
+    },
+    "structure_name": "mcterrain:old_mine_gallery",
+    "adjustment_radius": 3,
+    "facing_direction": "south",
+    "ground_level": 0,
+    "constraints": {
+      "block_intersection": {
+        "block_allowlist": [
+          "minecraft:air",
+          "minecraft:stone",
+          "minecraft:deepslate",
+          "minecraft:tuff",
+          "minecraft:granite",
+          "minecraft:diorite",
+          "minecraft:andesite",
+          "minecraft:gravel",
+          "minecraft:dirt",
+          "minecraft:calcite",
+          "minecraft:dripstone_block"
+        ]
+      }
+    }
+  }
+}

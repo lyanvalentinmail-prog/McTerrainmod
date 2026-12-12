@@ -1,0 +1,18 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:conditional_list": {
+    "description": {
+      "identifier": "mcterrain:ridge_cap"
+    },
+    "conditional_features": [
+      {
+        "places_feature": "mcterrain:ridge_snow_cap",
+        "condition": "v.worldy >= 126"
+      },
+      {
+        "places_feature": "mcterrain:ridge_grass_cap"
+      }
+    ],
+    "early_out_scheme": "placement_success"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:multiface_feature": {
+    "description": {
+      "identifier": "mcterrain:cave_glow_lichen"
+    },
+    "places_block": "minecraft:glow_lichen",
+    "search_range": 6,
+    "can_place_on_floor": true,
+    "can_place_on_ceiling": true,
+    "can_place_on_wall": true,
+    "chance_of_spreading": 0.035,
+    "can_place_on": [
+      "minecraft:stone",
+      "minecraft:deepslate",
+      "minecraft:tuff",
+      "minecraft:calcite",
+      "minecraft:smooth_basalt",
+      "minecraft:granite",
+      "minecraft:diorite",
+      "minecraft:andesite"
+    ]
+  }
+}

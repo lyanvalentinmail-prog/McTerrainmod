@@ -1,0 +1,16 @@
+{
+  "name": "mcterrain-bedrock",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" },
+  "devDependencies": {
+    "@bridge-editor/molang": "2.0.2",
+    "fflate": "0.8.4",
+    "nbtify": "2.2.0"
+  }
+}

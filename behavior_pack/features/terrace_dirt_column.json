@@ -1,0 +1,22 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:scatter_feature": {
+    "description": {
+      "identifier": "mcterrain:terrace_dirt_column"
+    },
+    "places_feature": "mcterrain:terrace_dirt_block",
+    "distribution": {
+      "coordinate_eval_order": "xzy",
+      "x": 0,
+      "z": 0,
+      "iterations": "t.count=math.floor(math.max(0, (70 + q.noise(v.worldx/192, v.worldz/192)*2 + q.noise(v.worldx/54, v.worldz/54)*0.45) - (q.above_top_solid(v.worldx, v.worldz)))); return t.count;",
+      "y": {
+        "distribution": "fixed_grid",
+        "extent": [
+          0,
+          "(math.floor(math.max(0, (70 + q.noise(v.worldx/192, v.worldz/192)*2 + q.noise(v.worldx/54, v.worldz/54)*0.45) - (q.above_top_solid(v.worldx, v.worldz)))))-1"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:scatter_feature": {
+    "description": {
+      "identifier": "mcterrain:ridge_stone_column"
+    },
+    "places_feature": "mcterrain:ridge_stone_block",
+    "distribution": {
+      "coordinate_eval_order": "xzy",
+      "x": 0,
+      "z": 0,
+      "iterations": "t.count=math.floor(math.max(0, math.max(0, (q.noise(v.worldx/245, v.worldz/245) - 0.52)*164 + q.noise(v.worldx/78, v.worldz/78)*1.7))); return t.count;",
+      "y": {
+        "distribution": "fixed_grid",
+        "extent": [
+          0,
+          "(math.floor(math.max(0, math.max(0, (q.noise(v.worldx/245, v.worldz/245) - 0.52)*164 + q.noise(v.worldx/78, v.worldz/78)*1.7))))-1"
+        ]
+      }
+    }
+  }
+}
