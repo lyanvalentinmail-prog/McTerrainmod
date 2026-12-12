@@ -1,0 +1,18 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:conditional_list": {
+    "description": {
+      "identifier": "mcterrain:mineshaft_variant"
+    },
+    "conditional_features": [
+      {
+        "places_feature": "mcterrain:old_mine_gallery",
+        "condition": "q.noise(v.worldx/96, v.worldz/96) > 0"
+      },
+      {
+        "places_feature": "mcterrain:geode_survey_room"
+      }
+    ],
+    "early_out_scheme": "placement_success"
+  }
+}

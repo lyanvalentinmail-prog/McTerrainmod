@@ -1,0 +1,12 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:aggregate_feature": {
+    "description": {
+      "identifier": "mcterrain:soft_terrain_surface"
+    },
+    "features": [
+      "mcterrain:terrace_dirt_column",
+      "mcterrain:terrace_grass_cap"
+    ]
+  }
+}

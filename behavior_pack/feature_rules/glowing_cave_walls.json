@@ -1,0 +1,39 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "mcterrain:glowing_cave_walls",
+      "places_feature": "mcterrain:cave_glow_lichen"
+    },
+    "conditions": {
+      "placement_pass": "after_underground_pass",
+      "minecraft:biome_filter": [
+        {
+          "test": "has_biome_tag",
+          "operator": "==",
+          "value": "overworld"
+        }
+      ]
+    },
+    "distribution": {
+      "iterations": 8,
+      "scatter_chance": 0.9,
+      "coordinate_eval_order": "xzy",
+      "x": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          15
+        ]
+      },
+      "y": "query.heightmap(variable.worldx, variable.worldz) - 30",
+      "z": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          15
+        ]
+      }
+    }
+  }
+}

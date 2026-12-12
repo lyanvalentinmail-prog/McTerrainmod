@@ -1,0 +1,22 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:scatter_feature": {
+    "description": {
+      "identifier": "mcterrain:volcano_basalt_column"
+    },
+    "places_feature": "mcterrain:volcano_basalt_block",
+    "distribution": {
+      "coordinate_eval_order": "xzy",
+      "x": 0,
+      "z": 0,
+      "iterations": "t.count=math.floor(math.max(0, t.cellx=math.floor(v.worldx/320+0.5); t.cellz=math.floor(v.worldz/320+0.5); t.cx=t.cellx*320+q.noise(t.cellx*1.137+31, t.cellz*1.137-19)*40; t.cz=t.cellz*320+q.noise(t.cellx*1.137-71, t.cellz*1.137+43)*40; t.dx=v.worldx-t.cx; t.dz=v.worldz-t.cz; t.r=math.sqrt(t.dx*t.dx+t.dz*t.dz); t.height=math.floor(math.max(0, 66*math.max(0, 1-t.r/36)-26*math.max(0, 1-t.r/8)+q.noise(v.worldx/14,v.worldz/14)*1.2)); return t.height;)); return t.count;",
+      "y": {
+        "distribution": "fixed_grid",
+        "extent": [
+          0,
+          "(math.floor(math.max(0, t.cellx=math.floor(v.worldx/320+0.5); t.cellz=math.floor(v.worldz/320+0.5); t.cx=t.cellx*320+q.noise(t.cellx*1.137+31, t.cellz*1.137-19)*40; t.cz=t.cellz*320+q.noise(t.cellx*1.137-71, t.cellz*1.137+43)*40; t.dx=v.worldx-t.cx; t.dz=v.worldz-t.cz; t.r=math.sqrt(t.dx*t.dx+t.dz*t.dz); t.height=math.floor(math.max(0, 66*math.max(0, 1-t.r/36)-26*math.max(0, 1-t.r/8)+q.noise(v.worldx/14,v.worldz/14)*1.2)); return t.height;)))-1"
+        ]
+      }
+    }
+  }
+}

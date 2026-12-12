@@ -1,0 +1,12 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:cave_carver_feature": {
+    "description": {
+      "identifier": "mcterrain:cave_carver"
+    },
+    "fill_with": "minecraft:air",
+    "width_modifier": "math.random(0.55, 0.95)",
+    "skip_carve_chance": 6,
+    "height_limit": 52
+  }
+}

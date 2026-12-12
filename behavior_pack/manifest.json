@@ -1,0 +1,35 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "McTerrain — Relieve suave",
+    "description": "Llanuras más suaves, montañas, volcanes, cuevas iluminadas y minas nuevas. Requiere Minecraft Bedrock 1.26.50 o posterior.",
+    "uuid": "02355cc3-f8ce-4e3a-8c52-d2b8e8d9dadb",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      50
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "65259495-7efa-4cc6-bebc-bda97003b3d3",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "McTerrain"
+    ],
+    "license": "MIT"
+  }
+}
